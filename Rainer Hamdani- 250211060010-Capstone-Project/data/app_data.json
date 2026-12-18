@@ -1,0 +1,131 @@
+{
+    "products": [
+        {
+            "product_id": "PRD-001",
+            "name": "Mechanical Keyboard RGB",
+            "price": 750000.0,
+            "stock": 8,
+            "category": "Elektronik"
+        },
+        {
+            "product_id": "PRD-002",
+            "name": "USB-C Docking Station",
+            "price": 450000.0,
+            "stock": 3,
+            "category": "Aksesoris"
+        },
+        {
+            "product_id": "PRD-003",
+            "name": "Gaming Mouse Wireless (Diskon 20%)",
+            "price": 320000.0,
+            "stock": 13,
+            "category": "Promo"
+        },
+        {
+            "product_id": "PRD-004",
+            "name": "Monitor IPS 24 Inch",
+            "price": 2150000.0,
+            "stock": 5,
+            "category": "Monitor"
+        }
+    ],
+    "customers": [
+        {
+            "customer_id": "CUST-001",
+            "name": "Andi Pratama",
+            "email": "andi.pratama@unsrat.ac.id"
+        },
+        {
+            "customer_id": "CUST-002",
+            "name": "Siti Rahmawati",
+            "email": "siti.rahma@gmail.com"
+        },
+        {
+            "customer_id": "3",
+            "name": "Rainer Jason Hamdani",
+            "email": "rainer@gmail.com"
+        }
+    ],
+    "orders": [
+        {
+            "order_id": "ORD-20261210-001",
+            "customer_id": "CUST-001",
+            "status": "PAID",
+            "payment_method": "E-Wallet (GoPay)",
+            "payment_fee": 0.0,
+            "created_at": "2026-12-10 15:30:34",
+            "subtotal": 1390000.0,
+            "tax": 152900.0,
+            "grand_total": 1542900.0,
+            "items": [
+                {
+                    "product_id": "PRD-001",
+                    "product_name": "Mechanical Keyboard RGB",
+                    "quantity": 1,
+                    "unit_price": 750000.0,
+                    "subtotal": 750000.0
+                },
+                {
+                    "product_id": "PRD-003",
+                    "product_name": "Gaming Mouse Wireless (Diskon 20%)",
+                    "quantity": 2,
+                    "unit_price": 320000.0,
+                    "subtotal": 640000.0
+                }
+            ]
+        },
+        {
+            "order_id": "ORD-20261210-002",
+            "customer_id": "CUST-002",
+            "status": "PAID",
+            "payment_method": "Credit Card (Visa/Mastercard)",
+            "payment_fee": 57720.0,
+            "created_at": "2026-12-10 15:30:34",
+            "subtotal": 2600000.0,
+            "tax": 286000.0,
+            "grand_total": 2943720.0,
+            "items": [
+                {
+                    "product_id": "PRD-004",
+                    "product_name": "Monitor IPS 24 Inch",
+                    "quantity": 1,
+                    "unit_price": 2150000.0,
+                    "subtotal": 2150000.0
+                },
+                {
+                    "product_id": "PRD-002",
+                    "product_name": "USB-C Docking Station",
+                    "quantity": 1,
+                    "unit_price": 450000.0,
+                    "subtotal": 450000.0
+                }
+            ]
+        },
+        {
+            "order_id": "ORD-20261211-003",
+            "customer_id": "3",
+            "status": "PAID",
+            "payment_method": "Credit Card (Visa/Mastercard)",
+            "payment_fee": 16650.0,
+            "created_at": "2026-12-11 23:42:45",
+            "subtotal": 750000.0,
+            "tax": 82500.0,
+            "grand_total": 849150.0,
+            "items": [
+                {
+                    "product_id": "PRD-001",
+                    "product_name": "Mechanical Keyboard RGB",
+                    "quantity": 1,
+                    "unit_price": 750000.0,
+                    "subtotal": 750000.0
+                }
+            ]
+        }
+    ],
+    "transaction_logs": [
+        "[2026-12-10 15:30:34] Checkout pelanggan=CUST-001 | gateway=E-Wallet (GoPay) | hasil=SUCCESS (ORD-20261210-001)",
+        "[2026-12-10 15:30:34] Checkout pelanggan=CUST-002 | gateway=Credit Card (Visa/Mastercard) | hasil=SUCCESS (ORD-20261210-002)",
+        "[2026-12-11 23:42:45] Checkout pelanggan=3 | gateway=Credit Card (Visa/Mastercard) | hasil=SUCCESS (ORD-20261211-003)",
+        "[2026-12-11 23:43:19] Checkout pelanggan=3 | gateway=E-Wallet (ovo) | hasil=PAYMENT_FAILED (PAY-002)"
+    ]
+}
